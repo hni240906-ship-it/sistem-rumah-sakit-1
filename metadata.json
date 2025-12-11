@@ -1,0 +1,5 @@
+{
+  "name": "Sistem Multi-Agen RS Terintegrasi",
+  "description": "Platform simulasi integrasi sistem informasi rumah sakit berbasis Multi-Agen (AI) yang mematuhi standar RME Indonesia, memisahkan Logic of Care dan Logic of Business.",
+  "requestFramePermissions": []
+}
